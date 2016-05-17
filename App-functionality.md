@@ -8,6 +8,8 @@
 * Moznost napsat email organizatorovi kurzu
 * Ručná aktualizácia
 * Automatická aktualizácia (ako často sa zvykne niečo meniť? alebo pribudne nový kurz?) - moc casto ne, vynechal bych a cele nacital z netu a pripadne jen rucne aktualizoval.
+* Otvorenie adresy cez iOS mapy.
+* Nativny iOS share (mozno v buducnosti) ja to zvyknem pouzivat najme na bookmark do notes alebo pripomienok
 * Online režim
 * Portrait režim
 
