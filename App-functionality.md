@@ -1,9 +1,11 @@
 # Základná funkcionalita
-* Zoznam všetkých kurzov
+* Zoznam všetkých kurzov - načítavala by som ich neobmedzene bez stránkovania smerom nadol (neviem koľko ich môže byť)
 * Detail kurzu
 * Možnosť filtrovať kurzy podľa mesta
 * Možnosť pridať pripomienku ku kurzu
 * Možnosť registrovať sa na kurz (webview)
+* Ručná aktualizácia
+* Automatická aktualizácia (ako často sa zvykne niečo meniť? alebo pribudne nový kurz?)
 
 # Možno v ďalšej fáze
 * Push notifikácie keď bude publikovaný nový kurz
