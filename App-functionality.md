@@ -6,6 +6,8 @@
 * Možnosť registrovať sa na kurz (webview)
 * Ručná aktualizácia
 * Automatická aktualizácia (ako často sa zvykne niečo meniť? alebo pribudne nový kurz?)
+* Online režim
+* Portrait režim
 
 # Možno v ďalšej fáze
 * Push notifikácie keď bude publikovaný nový kurz
