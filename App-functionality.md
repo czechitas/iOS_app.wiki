@@ -4,8 +4,10 @@
 * Možnosť filtrovať kurzy podľa mesta
 * Možnosť pridať pripomienku ku kurzu
 * Možnosť registrovať sa na kurz (webview)
+* Moznost pridat cas kurzu do kalendare
+* Moznost napsat email organizatorovi kurzu
 * Ručná aktualizácia
-* Automatická aktualizácia (ako často sa zvykne niečo meniť? alebo pribudne nový kurz?)
+* Automatická aktualizácia (ako často sa zvykne niečo meniť? alebo pribudne nový kurz?) - moc casto ne, vynechal bych a cele nacital z netu a pripadne jen rucne aktualizoval.
 * Online režim
 * Portrait režim
 
