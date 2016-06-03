@@ -1,6 +1,6 @@
 | Názov       | Splash screen | 
 | ------------- |:-------------:| 
-| Popis      | Načítanie aplikácie |
+| Popis      | Načítanie aplikácie pri spustení |
 | Používateľ    | Neregistrovaný používateľ     |
 | Cieľ | ==      | 
 | Režim | Online      | 
