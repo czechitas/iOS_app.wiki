@@ -5,7 +5,7 @@
 | Cieľ | Pridať medzi obľúbené kurzy.     | 
 | Režim | Online      | 
 | Zobrazenie | Portrait     | 
-| Vstupné podmienky | Dátové pripojenie      | 
+| Vstupné podmienky | Dátové pripojenie. Kurz sa už nenachádza medzi obľúbenými kurzami.      | 
 | Výstupné podmienky | Kurz bol pridaný medzi obľúbené kurzy.      | 
 | Chybový stav | ==      | 
 | Screen | == | 
