@@ -14,6 +14,7 @@
 | Odoberať kurz | Trakovanie dát pomocou GA      | 
 | Napísať email koučovi | Podpora custom písma      | 
 | Otvoriť navigáciu |       |
+| Zobraziť zoznam obľúbených kurzov |       |
 
 
 # Možno v ďalšej fáze
