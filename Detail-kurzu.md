@@ -31,4 +31,6 @@ Podľa typu kurzu = pripravovaný/otvorený sa zobrazia dva stavy:
 
 **1. Registrovat se** - ak je kurz otvorený a je možné sa naň registrovať. Preddefinovane pri prvom načítaní pre všetky kurzy dostupné na adrese GET /api/v1/courses/open/ . Súčasťou tlačítka je link , na ktorom sa otvorí vo forme webview registračný formulár dostupný z atribútu registration_form_link . 
 
-**2. Mám zájem** - ak je kurz pripravovaný a nie je možné sa naň registrovať. Preddefinovane pri prvom načítaní pre všetky kurzy dostupné na adrese GET /api/v1/courses/prepared/ . Po kliknutí na tlačítko sa zobrazí modálne okno, do ktorého zadá užívateľ email a potvrdí záujem o kurz. Následne pri otvorení kurzu užívateľ obdrží email s informáciou o spustenej registrácii. Po prvom zadaní emailu si aplikácia zapamätá email užívateľa až do resetu alebo odinštalovania a automaticky pri druhom až n potvrdení tlačítka predvyplní adresu užívateľa. // Todo - došpecifikovať, v budúcnosti informácia pomocou PUSH notifikácie. 
+**2. Mám zájem** - ak je kurz pripravovaný a nie je možné sa naň registrovať. Preddefinovane pri prvom načítaní pre všetky kurzy dostupné na adrese GET /api/v1/courses/prepared/ . Súčasťou tlačítka je link , na ktorom sa otvorí vo forme webview formulár dostupný z atribútu interested_form_link . 
+
+Todo - došpecifikovať, v budúcnosti informácia pomocou PUSH notifikácie. 
