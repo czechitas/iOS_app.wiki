@@ -13,6 +13,7 @@
 # Dáta
 Do emailu sa odošlú dáta:
 * to - email kouča dostupný z dát pre detail kurzu = couch.user
-* from - email používateľa. Ak je uložený v dátach spojených s užívateľom na danom zariadení predvyplní sa jeho email, inak zadá email ručne.
 * subject - zadá používateľ v aplikácii
 * body - zadá používateľ v aplikácii
+
+Ak nie je dostupný email kouča , aplikácia zobrazuje všeobecný czechitas email na vybranú kontaktnú osobu.
