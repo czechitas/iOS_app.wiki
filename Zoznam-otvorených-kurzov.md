@@ -1,6 +1,6 @@
 | Názov       | Otvorené kurzy | 
 | ------------- |:-------------:| 
-| Popis      | Zoznam otvorených (na ktoré je možné sa registrovať) kurzov. Kurzy sú radené preddefinovane podľa dátumu zmeny (zo serveru) za všetky mestá a kategórie.  |
+| Popis      | Zoznam otvorených (na ktoré je možné sa registrovať) kurzov. Kurzy sú radené preddefinovane podľa dátumu registrácie (zo serveru) za všetky mestá a kategórie.  |
 | Používateľ    | Neregistrovaný používateľ     |
 | Cieľ | Zobraziť zoznam všetkých dostupných kurzov s možnosťou prejsť do detailu kurzu.      | 
 | Režim | Online      | 
