@@ -1,1 +1,1 @@
-Welcome to the iOS_app wiki!
+Hlavný branch = master
