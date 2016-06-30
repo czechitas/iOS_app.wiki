@@ -8,13 +8,7 @@
 | Vstupné podmienky | Dátové pripojenie      | 
 | Výstupné podmienky | Aktuálny zoznam pripravovaných kurzov      | 
 | Chybový stav | V prípade výpadku pripojenia, zobrazenie informácie o chybe.      | 
-| Screen | ![](https://cloud.githubusercontent.com/assets/3219358/15455541/71e5486a-2057-11e6-91e2-581c4e62d179.jpg) | 
-
-# Dáta
-GET https://czechitas-app.herokuapp.com:443/api/v1/courses/{pk}/
-
-Parametre:
-pk - id kurzu (integer)
+| Screen | ![](https://cloud.githubusercontent.com/assets/3219358/16488550/58f2b476-3ed1-11e6-946a-81a75689adc2.png) | 
 
 Atribúty:
 * Názov kurzu - title
@@ -23,13 +17,14 @@ Atribúty:
 * Dátum konca kurzu - course_end_date
 * Čas začiatku kurzu - course_start_date 
 * Čas ukončenia kurzu - course_end_date
-* Cena kurzu - course_price (ak nie je zadaná, alebo je zadaná nula, zobraziť Zdarma)
+* Cena kurzu - course_price 
 * Čo so sebou - notes
 * Miesto konania kurzu - course_venue.title, course_venue.street_name, course_venue.street_number, course_venue.city
 * Farba kategórie kurzu - course_category.color_code
 * Názov kategórie kurzu - course_category.title
 * Email organizátora - couch.user
 * Link na registračný formulár - registration_form_link
+* Link na formulár mám záujem - interested_form_link
 
 # Stavy tlačítok
 Podľa typu kurzu = pripravovaný/otvorený sa zobrazia dva stavy:
