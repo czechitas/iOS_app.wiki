@@ -1,11 +1,3 @@
-# Autorizácia
-
-Basic Auth pod užívateľom:
-* username: mobile.user
-* password: Encoder237
-
-Poznámka: Časom môžem zmeniť na token autorizáciu.
-
 # Dokumentácia
 Dokumentácia je dostupná na adrese https://czechitas-app.herokuapp.com/api/docs/ .
 * username: admin
