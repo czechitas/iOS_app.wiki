@@ -1,6 +1,6 @@
 | Názov       | Pripravované kurzy | 
 | ------------- |:-------------:| 
-| Popis      | Zoznam pripravovaných (na ktoré nie je možné sa ešte registrovať) kurzov. Kurzy sú radené preddefinovane podľa dátumu zmeny (zo serveru) za všetky mestá a kategórie.  |
+| Popis      | Zoznam pripravovaných (na ktoré nie je možné sa ešte registrovať) kurzov. Kurzy sú radené preddefinovane podľa dátumu registrácie (zo serveru) za všetky mestá a kategórie.  |
 | Používateľ    | Neregistrovaný používateľ     |
 | Cieľ | Zobraziť zoznam všetkých dostupných kurzov s možnosťou prejsť do detailu kurzu.      | 
 | Režim | Online      | 
