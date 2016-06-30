@@ -2,7 +2,7 @@
 | ------------- |:-------------:| 
 | Popis      | V detaile kurzu je možné kliknúť na ikonku kalendára, kedy sa pridá kurz do systémového kalendára používateľa.   |
 | Používateľ    | Neregistrovaný používateľ     |
-| Cieľ | Kurz pridaný do kalendára     | 
+| Cieľ | Kurz pridaný do kalendára. Ak sa už kurz v kalendári nachádza zobraziť informáciu o existujúcom kurze v kalendári a kurz duplicitne do kalendára pridaný nebude.    | 
 | Režim | Online      | 
 | Zobrazenie | Portrait     | 
 | Vstupné podmienky | Povolenie užívateľom      | 
@@ -17,5 +17,3 @@ Informácie v kalendári by mali z detailu kurzu tvoriť:
 * čas začiatku kurzu
 * čas konca kurzu
 * názov kurzu
-* lokácia kurzu
-* popis - (zadaný v kóde nie z api) - bude doplnené
