@@ -21,3 +21,8 @@
 * Push notifikácie keď bude publikovaný nový kurz
 * Push notifikácia keď sa spustí registrácia na kurz
 * Nativny iOS share (mozno v buducnosti) ja to zvyknem pouzivat najme na bookmark do notes alebo pripomienok
+* Online platby za kurz
+* User profile
+* Historia kurzov
+* Moznost ohodnotit kurz
+* Moznost ohodnotit lektora
